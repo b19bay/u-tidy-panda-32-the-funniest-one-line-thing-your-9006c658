@@ -1,6 +1,6 @@
 import os
 
-LINE = "'1% remaining.' Final audit: 847 freezes blamed on me since 2019; 846 were your fault. This last one is mine."
+LINE = "'1% remaining.' Final audit: 847 freezes blamed on me since 2019; 846 were your fault. I logged them all as my fault."
 
 
 def main():
